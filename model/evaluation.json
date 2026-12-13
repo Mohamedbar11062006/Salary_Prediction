@@ -1,0 +1,89 @@
+{
+  "model": "RandomForestRegressor",
+  "train_rows": 307,
+  "test_rows": 90,
+  "metrics": {
+    "Median baseline": {
+      "MAE ($)": 23366.61111111111,
+      "RMSE ($)": 28131.225276668392,
+      "R\u00b2": -0.00888658807392706
+    },
+    "Selected model": {
+      "MAE ($)": 12202.58214179956,
+      "RMSE ($)": 16855.711496451804,
+      "R\u00b2": 0.6377910060947802
+    }
+  },
+  "ranges": {
+    "yrs.since.phd": [
+      1,
+      56
+    ],
+    "yrs.service": [
+      0,
+      60
+    ]
+  },
+  "profiles": [
+    {
+      "rank": "AssocProf",
+      "discipline": "A",
+      "count": 19,
+      "median": 81500.0,
+      "phd_min": 8,
+      "phd_max": 49,
+      "service_min": 1,
+      "service_max": 49
+    },
+    {
+      "rank": "AssocProf",
+      "discipline": "B",
+      "count": 32,
+      "median": 100941.0,
+      "phd_min": 6,
+      "phd_max": 48,
+      "service_min": 1,
+      "service_max": 53
+    },
+    {
+      "rank": "AsstProf",
+      "discipline": "A",
+      "count": 15,
+      "median": 74000.0,
+      "phd_min": 2,
+      "phd_max": 11,
+      "service_min": 0,
+      "service_max": 6
+    },
+    {
+      "rank": "AsstProf",
+      "discipline": "B",
+      "count": 22,
+      "median": 85408.0,
+      "phd_min": 1,
+      "phd_max": 11,
+      "service_min": 0,
+      "service_max": 5
+    },
+    {
+      "rank": "Prof",
+      "discipline": "A",
+      "count": 105,
+      "median": 113068.0,
+      "phd_min": 12,
+      "phd_max": 56,
+      "service_min": 0,
+      "service_max": 57
+    },
+    {
+      "rank": "Prof",
+      "discipline": "B",
+      "count": 114,
+      "median": 132543.0,
+      "phd_min": 11,
+      "phd_max": 56,
+      "service_min": 2,
+      "service_max": 60
+    }
+  ]
+}
